@@ -70,7 +70,7 @@ This project demonstrates:
 Clone the repository:
 
 ```bash
-git clone https://github.com/hamzazubair1/brand-store.git
+https://github.com/hamzazubair1/brand-store.git
 ```
 
 Navigate to the project directory:
