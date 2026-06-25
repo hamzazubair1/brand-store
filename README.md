@@ -1,28 +1,37 @@
-# Brand Store
+# 🛍️ Brand Store
 
-A modern and responsive eCommerce frontend developed as part of the **Developers Hub Frontend Internship**. The project focuses on creating a clean user interface, smooth user experience, and mobile-friendly design using modern web technologies.
+![Brand Store Banner](./assets/images/preview.png)
 
-## 🚀 Features
+A modern, responsive, and visually appealing e-commerce frontend built as part of the **Developers Hub Frontend Internship Program**.
 
-* Responsive Design (Mobile, Tablet & Desktop)
-* Modern and Clean UI
+The project focuses on creating a premium online shopping experience using clean UI design, responsive layouts, reusable components, and modern frontend development practices.
+
+## 🚀 Live Demo
+
+🔗 https://brand-we.netlify.app/
+
+## ✨ Features
+
+* Fully Responsive Design
+* Modern E-Commerce UI
+* Dynamic Header & Footer Components
 * Product Listing Page
-* Product Details Page
-* Shopping Cart Interface
+* Product Detail Page
 * Search Functionality
 * Category Filtering
-* Reusable Components
+* Shopping Cart Drawer
+* Local Storage Cart Management
 * Smooth Animations & Transitions
-* User-Friendly Navigation
+* Mobile-Friendly Navigation
 
 ## 🛠️ Technologies Used
 
 * HTML5
 * CSS3
 * JavaScript (ES6+)
-* Responsive Design
 * Flexbox
 * CSS Grid
+* Local Storage API
 
 ## 📂 Project Structure
 
@@ -45,51 +54,70 @@ brand-store/
 └── README.md
 ```
 
-## 🎯 Project Objectives
+## 🎯 Internship Objectives
 
-This project was built to demonstrate:
+This project demonstrates:
 
-* Frontend Development Skills
 * Responsive Web Design
-* Clean Code Practices
-* UI/UX Design Principles
-* Component-Based Structure
+* Frontend Development Skills
+* UI/UX Best Practices
 * JavaScript DOM Manipulation
+* Component-Based Architecture
+* Clean and Maintainable Code
 
-## 💻 Getting Started
+## ⚙️ Getting Started
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/brand-store.git
+git clone https://github.com/hamzazubair1/brand-store.git
 ```
 
-Open the project folder and run it using:
+Navigate to the project directory:
 
-* VS Code Live Server
-* Python HTTP Server
-* Any Local Development Server
+```bash
+cd brand-store
+```
 
-Example:
+Run using a local server:
+
+### VS Code Live Server
+
+1. Install the Live Server extension.
+2. Right-click `index.html`.
+3. Select **Open with Live Server**.
+
+### Python Server
 
 ```bash
 python -m http.server 8000
 ```
 
-Then visit:
+Open:
 
 ```text
 http://localhost:8000
 ```
 
-## 📸 Preview
+## 📸 Screenshots
 
-Add screenshots or GIFs of your project here.
+Add project screenshots here:
 
-## 👨‍💻 Internship Project
+* Home Page
+* Product Listing Page
+* Product Details Page
+* Shopping Cart
 
-Developed as part of the **Developers Hub Frontend Internship Program** to showcase frontend development and responsive web design skills.
+## 👨‍💻 Developer
+
+**Hamza Zubair**
+
+GitHub: https://github.com/hamzazubair1
+
+## 🏢 Internship
+
+Developed for the **Developers Hub Frontend Internship Program**.
 
 ## 📄 License
 
-This project is for educational and internship assessment purposes.
+This project is created for educational and internship assessment purposes.
