@@ -1,4 +1,4 @@
-# Aura & Co. - Premium E-Commerce Frontend Design
+# Brand store - Premium E-Commerce Frontend Design
 
 A stunning, responsive, luxury minimalist e-commerce frontend built using semantic HTML5, custom vanilla CSS variables, and native JavaScript.
 
