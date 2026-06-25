@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura & Co. | Catalog</title>
+    <meta name="description" content="Explore our collection of premium minimalist lifestyle goods, including high-end furniture, designer lighting, and smart tech devices.">
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style-v4.css">
+</head>
+<body>
+
+    <!-- Header Hook (Dynamic load) -->
+    <header id="main-header"></header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            
+            <!-- Breadcrumbs / Top header -->
+            <div class="product-details-container" style="padding-bottom: 0;">
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a> <span>/</span> <a href="product-list.html">Catalog</a>
+                </div>
+            </div>
+
+            <div class="shop-layout">
+                
+                <!-- Left Sidebar Filters -->
+                <aside class="filter-sidebar">
+                    <!-- Category -->
+                    <div class="filter-group">
+                        <h3 class="filter-group-title">
+                            <span>Category</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+                        </h3>
+                        <ul class="filter-list" id="category-filter-list">
+                            <!-- Populated from products.js -->
+                        </ul>
+                    </div>
+
+                    <!-- Brands -->
+                    <div class="filter-group">
+                        <h3 class="filter-group-title">
+                            <span>Brands</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+                        </h3>
+                        <ul class="filter-list">
+                            <li><label class="filter-checkbox-label"><input type="checkbox" name="brand" value="Samsung"> Samsung</label></li>
+                            <li><label class="filter-checkbox-label"><input type="checkbox" name="brand" value="Apple"> Apple</label></li>
+                            <li><label class="filter-checkbox-label"><input type="checkbox" name="brand" value="Huawei"> Huawei</label></li>
+                            <li><label class="filter-checkbox-label"><input type="checkbox" name="brand" value="Pocco"> Pocco</label></li>
+                            <li><label class="filter-checkbox-label"><input type="checkbox" name="brand" value="Lenovo"> Lenovo</label></li>
+                        </ul>
+                        <a href="#" class="sidebar-link-blue" onclick="event.preventDefault(); showToast('See all brands clicked!', 'success');">See all</a>
+                    </div>
+
+                    <!-- Features -->
+                    <div class="filter-group">
+                        <h3 class="filter-group-title">
+                            <span>Features</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+                        </h3>
+                        <ul class="filter-list">
+                            <li><label class="filter-checkbox-label"><input type="checkbox" name="feature" value="Metallic"> Metallic</label></li>
+                            <li><label class="filter-checkbox-label"><input type="checkbox" name="feature" value="Plastic cover"> Plastic cover</label></li>
+                            <li><label class="filter-checkbox-label"><input type="checkbox" name="feature" value="8GB Ram"> 8GB Ram</label></li>
+                            <li><label class="filter-checkbox-label"><input type="checkbox" name="feature" value="Super power"> Super power</label></li>
+                            <li><label class="filter-checkbox-label"><input type="checkbox" name="feature" value="Large Memory"> Large Memory</label></li>
+                        </ul>
+                        <a href="#" class="sidebar-link-blue" onclick="event.preventDefault(); showToast('See all features clicked!', 'success');">See all</a>
+                    </div>
+
+                    <!-- Price Range -->
+                    <div class="filter-group">
+                        <h3 class="filter-group-title">
+                            <span>Price Range</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+                        </h3>
+                        <div class="price-range-inputs">
+                            <input type="range" class="price-range-slider" id="price-slider" min="0" max="1000" value="1000">
+                            <div class="price-inputs-row">
+                                <div class="price-input-wrapper">
+                                    <label for="price-min">Min</label>
+                                    <input type="number" id="price-min" value="0">
+                                </div>
+                                <div class="price-input-wrapper">
+                                    <label for="price-max">Max</label>
+                                    <input type="number" id="price-max" value="1000">
+                                </div>
+                            </div>
+                            <button type="button" class="btn-price-apply" id="price-apply-btn">Apply</button>
+                        </div>
+                    </div>
+
+                    <!-- Condition -->
+                    <div class="filter-group">
+                        <h3 class="filter-group-title">
+                            <span>Condition</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+                        </h3>
+                        <ul class="filter-list">
+                            <li><label class="filter-radio-label"><input type="radio" name="condition" value="Any" checked> Any</label></li>
+                            <li><label class="filter-radio-label"><input type="radio" name="condition" value="Refurbished"> Refurbished</label></li>
+                            <li><label class="filter-radio-label"><input type="radio" name="condition" value="Brand new"> Brand new</label></li>
+                            <li><label class="filter-radio-label"><input type="radio" name="condition" value="Old items"> Old items</label></li>
+                        </ul>
+                    </div>
+
+                    <!-- Ratings -->
+                    <div class="filter-group">
+                        <h3 class="filter-group-title">
+                            <span>Ratings</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+                        </h3>
+                        <ul class="filter-list">
+                            <li>
+                                <label class="filter-checkbox-label">
+                                    <input type="checkbox" name="rating" value="5">
+                                    <span class="stars-gold">★★★★★</span>
+                                </label>
+                            </li>
+                            <li>
+                                <label class="filter-checkbox-label">
+                                    <input type="checkbox" name="rating" value="4">
+                                    <span class="stars-gold">★★★★☆</span>
+                                </label>
+                            </li>
+                            <li>
+                                <label class="filter-checkbox-label">
+                                    <input type="checkbox" name="rating" value="3">
+                                    <span class="stars-gold">★★★☆☆</span>
+                                </label>
+                            </li>
+                            <li>
+                                <label class="filter-checkbox-label">
+                                    <input type="checkbox" name="rating" value="2">
+                                    <span class="stars-gold">★★☆☆☆</span>
+                                </label>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Clear filters button -->
+                    <button class="btn btn-secondary" id="clear-filters-btn" style="width: 100%; font-size: 0.75rem; padding: 0.6rem;">Clear Filters</button>
+                </aside>
+
+                <!-- Right Catalog grid -->
+                <section class="catalog-section">
+                    
+                    <!-- Sorting & count header -->
+                    <div class="catalog-header">
+                        <div class="catalog-count" id="catalog-count-display">Showing 0 products</div>
+                        <div class="catalog-header-controls">
+                            <!-- Verified Checkbox -->
+                            <label class="verified-only-checkbox">
+                                <input type="checkbox" id="verified-only-toggle">
+                                <span>Verified only</span>
+                            </label>
+                            <!-- Sort select -->
+                            <div class="catalog-sort">
+                                <select id="catalog-sort-select" class="catalog-sort-select" aria-label="Sort products">
+                                    <option value="featured">Featured</option>
+                                    <option value="price-low">Price: Low to High</option>
+                                    <option value="price-high">Price: High to Low</option>
+                                    <option value="rating">Top Rated</option>
+                                </select>
+                            </div>
+                            <!-- View toggles -->
+                            <div class="layout-toggle-group">
+                                <button type="button" class="btn-toggle-layout" id="btn-toggle-grid" aria-label="Grid View" title="Grid View">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                                </button>
+                                <button type="button" class="btn-toggle-layout active" id="btn-toggle-list" aria-label="List View" title="List View">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Active Filter tags -->
+                    <div class="active-filters-container" id="active-filters-container">
+                        <!-- Injected filter tags -->
+                    </div>
+
+                    <!-- Grid -->
+                    <div class="grid grid-3" id="catalog-products-grid">
+                        <!-- Product cards loaded dynamically -->
+                    </div>
+
+                    <!-- Pagination Component -->
+                    <div class="pagination-container" style="display: flex; justify-content: flex-end; align-items: center; gap: 12px; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--color-border); flex-wrap: wrap;">
+                        <span style="font-size: 14px; color: var(--color-text-secondary);" id="pagination-showing-text">Showing 1-6 of 6 items</span>
+                        <div style="display: flex; gap: 6px;">
+                            <button type="button" class="btn btn-white" style="height: 38px; width: 38px; padding: 0; border: 1px solid #DEE2E7; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; cursor: not-allowed; opacity: 0.5; background-color:#FFFFFF;">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                            </button>
+                            <button type="button" class="btn btn-blue" style="height: 38px; width: 38px; padding: 0; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; background-color: #0D6EFD; color: #FFFFFF;">1</button>
+                            <button type="button" class="btn btn-white" style="height: 38px; width: 38px; padding: 0; border: 1px solid #DEE2E7; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; color: #1C1C1C; background-color:#FFFFFF;">2</button>
+                            <button type="button" class="btn btn-white" style="height: 38px; width: 38px; padding: 0; border: 1px solid #DEE2E7; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; color: #1C1C1C; background-color:#FFFFFF;">3</button>
+                            <button type="button" class="btn btn-white" style="height: 38px; width: 38px; padding: 0; border: 1px solid #DEE2E7; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; color: #1C1C1C; background-color:#FFFFFF;">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Empty state -->
+                    <div class="catalog-empty" id="catalog-empty-state" style="display: none;">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--color-text-muted); margin-bottom: var(--spacing-md);"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                        <h3 class="serif">No products found</h3>
+                        <p style="font-size: 0.9rem; margin-top: 4px;">Try modifying your search query or filters.</p>
+                    </div>
+
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Hook (Dynamic load) -->
+    <footer id="main-footer"></footer>
+
+    <!-- Global Scripts -->
+    <script src="assets/js/products.js?v=6"></script>
+    <script src="assets/js/main-v4.js?v=6"></script>
+
+    <!-- Page Specific Script -->
+    <script>
+        // Store filter states
+        let selectedCategories = [];
+        let selectedBrands = [];
+        let selectedFeatures = [];
+        let minPrice = 0;
+        let maxPrice = 1000;
+        let selectedCondition = "Any";
+        let selectedRatings = [];
+        let verifiedOnly = false;
+        let searchQuery = "";
+        let sortBy = "featured";
+        let viewLayout = "list"; // default is list as per B2B Figma layout screenshot
+
+        window.addEventListener("componentsLoaded", () => {
+            parseURLParams();
+            setupFilterControls();
+            renderCategoryList();
+            setupLayoutToggles();
+            applyFiltersAndRender();
+        });
+
+        /**
+         * Setup grid / list layout toggle click listeners
+         */
+        function setupLayoutToggles() {
+            const btnGrid = document.getElementById("btn-toggle-grid");
+            const btnList = document.getElementById("btn-toggle-list");
+
+            if (btnGrid && btnList) {
+                btnGrid.addEventListener("click", () => {
+                    viewLayout = "grid";
+                    btnGrid.classList.add("active");
+                    btnList.classList.remove("active");
+                    applyFiltersAndRender();
+                });
+
+                btnList.addEventListener("click", () => {
+                    viewLayout = "list";
+                    btnList.classList.add("active");
+                    btnGrid.classList.remove("active");
+                    applyFiltersAndRender();
+                });
+            }
+        }
+
+        /**
+         * Reads search query and category filters from the URL query parameters
+         */
+        function parseURLParams() {
+            const urlParams = new URLSearchParams(window.location.search);
+            
+            // Search Param
+            const searchParam = urlParams.get("search");
+            if (searchParam) {
+                searchQuery = searchParam;
+            }
+
+            // Category Param
+            const categoryParam = urlParams.get("category");
+            if (categoryParam) {
+                selectedCategories = [categoryParam];
+            }
+        }
+
+        /**
+         * Populates the sidebar categories dynamically from products database
+         */
+        function renderCategoryList() {
+            const categoryList = document.getElementById("category-filter-list");
+            if (!categoryList || typeof getCategoriesList !== "function") return;
+
+            const categories = getCategoriesList();
+            categoryList.innerHTML = categories.map(cat => {
+                const isChecked = selectedCategories.includes(cat) ? 'checked' : '';
+                return `
+                    <li>
+                        <label class="filter-checkbox-label">
+                            <input type="checkbox" class="category-checkbox" value="${cat}" ${isChecked}>
+                            ${cat}
+                        </label>
+                    </li>
+                `;
+            }).join("");
+
+            // Add event listeners on checkboxes
+            document.querySelectorAll(".category-checkbox").forEach(box => {
+                box.addEventListener("change", (e) => {
+                    if (e.target.checked) {
+                        selectedCategories.push(e.target.value);
+                    } else {
+                        selectedCategories = selectedCategories.filter(cat => cat !== e.target.value);
+                    }
+                    applyFiltersAndRender();
+                });
+            });
+        }
+
+        /**
+         * Attach events to range sliders, checkboxes, radios, sorts, and clear button
+         */
+        function setupFilterControls() {
+            const priceSlider = document.getElementById("price-slider");
+            const priceMinInput = document.getElementById("price-min");
+            const priceMaxInput = document.getElementById("price-max");
+            const priceApplyBtn = document.getElementById("price-apply-btn");
+            const sortSelect = document.getElementById("catalog-sort-select");
+            const clearBtn = document.getElementById("clear-filters-btn");
+            const verifiedToggle = document.getElementById("verified-only-toggle");
+
+            // Slider drag event
+            if (priceSlider) {
+                priceSlider.addEventListener("input", (e) => {
+                    maxPrice = parseFloat(e.target.value);
+                    if (priceMaxInput) {
+                        priceMaxInput.value = maxPrice;
+                    }
+                    applyFiltersAndRender();
+                });
+            }
+
+            // Min/Max price inputs and Apply button
+            if (priceApplyBtn && priceMinInput && priceMaxInput) {
+                priceApplyBtn.addEventListener("click", () => {
+                    minPrice = parseFloat(priceMinInput.value) || 0;
+                    maxPrice = parseFloat(priceMaxInput.value) || 1000;
+                    if (priceSlider) {
+                        priceSlider.value = maxPrice;
+                    }
+                    applyFiltersAndRender();
+                });
+
+                // Trigger apply on Enter key
+                [priceMinInput, priceMaxInput].forEach(input => {
+                    input.addEventListener("keyup", (e) => {
+                        if (e.key === "Enter") {
+                            priceApplyBtn.click();
+                        }
+                    });
+                });
+            }
+
+            // Brands filter event listeners
+            document.querySelectorAll('input[name="brand"]').forEach(box => {
+                box.addEventListener("change", (e) => {
+                    if (e.target.checked) {
+                        selectedBrands.push(e.target.value);
+                    } else {
+                        selectedBrands = selectedBrands.filter(b => b !== e.target.value);
+                    }
+                    applyFiltersAndRender();
+                });
+            });
+
+            // Features filter event listeners
+            document.querySelectorAll('input[name="feature"]').forEach(box => {
+                box.addEventListener("change", (e) => {
+                    if (e.target.checked) {
+                        selectedFeatures.push(e.target.value);
+                    } else {
+                        selectedFeatures = selectedFeatures.filter(f => f !== e.target.value);
+                    }
+                    applyFiltersAndRender();
+                });
+            });
+
+            // Condition radio event listeners
+            document.querySelectorAll('input[name="condition"]').forEach(radio => {
+                radio.addEventListener("change", (e) => {
+                    if (e.target.checked) {
+                        selectedCondition = e.target.value;
+                        applyFiltersAndRender();
+                    }
+                });
+            });
+
+            // Rating filter event listeners
+            document.querySelectorAll('input[name="rating"]').forEach(box => {
+                box.addEventListener("change", (e) => {
+                    const ratingVal = parseInt(e.target.value);
+                    if (e.target.checked) {
+                        selectedRatings.push(ratingVal);
+                    } else {
+                        selectedRatings = selectedRatings.filter(r => r !== ratingVal);
+                    }
+                    applyFiltersAndRender();
+                });
+            });
+
+            // Verified Only toggle event listener
+            if (verifiedToggle) {
+                verifiedToggle.addEventListener("change", (e) => {
+                    verifiedOnly = e.target.checked;
+                    applyFiltersAndRender();
+                });
+            }
+
+            // Sort Selector
+            if (sortSelect) {
+                sortSelect.addEventListener("change", (e) => {
+                    sortBy = e.target.value;
+                    applyFiltersAndRender();
+                });
+            }
+
+            // Clear Button
+            if (clearBtn) {
+                clearBtn.addEventListener("click", () => {
+                    selectedCategories = [];
+                    selectedBrands = [];
+                    selectedFeatures = [];
+                    minPrice = 0;
+                    maxPrice = 1000;
+                    selectedCondition = "Any";
+                    selectedRatings = [];
+                    verifiedOnly = false;
+                    searchQuery = "";
+                    sortBy = "featured";
+                    
+                    // Reset inputs in UI
+                    if (priceSlider) priceSlider.value = 1000;
+                    if (priceMinInput) priceMinInput.value = 0;
+                    if (priceMaxInput) priceMaxInput.value = 1000;
+                    if (sortSelect) sortSelect.value = "featured";
+                    if (verifiedToggle) verifiedToggle.checked = false;
+
+                    const searchInput = document.getElementById("header-search-input");
+                    if (searchInput) {
+                        searchInput.value = "";
+                    }
+                    
+                    // Uncheck checkboxes & reset radio buttons
+                    document.querySelectorAll(".category-checkbox").forEach(box => box.checked = false);
+                    document.querySelectorAll('input[name="brand"]').forEach(box => box.checked = false);
+                    document.querySelectorAll('input[name="feature"]').forEach(box => box.checked = false);
+                    document.querySelectorAll('input[name="rating"]').forEach(box => box.checked = false);
+                    
+                    const anyRadio = document.querySelector('input[name="condition"][value="Any"]');
+                    if (anyRadio) anyRadio.checked = true;
+                    
+                    // Clear address query string without reloading page
+                    history.pushState(null, "", window.location.pathname);
+                    applyFiltersAndRender();
+                });
+            }
+        }
+
+        /**
+         * Render catalog products based on current active filters
+         */
+        function applyFiltersAndRender() {
+            const grid = document.getElementById("catalog-products-grid");
+            const emptyState = document.getElementById("catalog-empty-state");
+            const countDisplay = document.getElementById("catalog-count-display");
+            
+            if (!grid || typeof filterAndSortProducts !== "function") return;
+
+            const filtered = filterAndSortProducts({
+                categories: selectedCategories,
+                brands: selectedBrands,
+                features: selectedFeatures,
+                minPrice: minPrice,
+                maxPrice: maxPrice,
+                condition: selectedCondition,
+                ratings: selectedRatings,
+                verifiedOnly: verifiedOnly,
+                searchQuery: searchQuery,
+                sortBy: sortBy
+            });
+
+            // Update Count display in Figma style: "X items in Category Name"
+            const catText = selectedCategories.length > 0 ? selectedCategories.join(", ") : "All categories";
+            countDisplay.innerHTML = `<strong>${filtered.length.toLocaleString()}</strong> items in <strong>${catText}</strong>`;
+
+            // Update pagination text
+            const pagText = document.getElementById("pagination-showing-text");
+            if (pagText) {
+                pagText.textContent = `Showing 1-${filtered.length} of ${filtered.length} items`;
+            }
+
+            // Render active filters tags
+            renderActiveFilterTags();
+
+            if (filtered.length === 0) {
+                grid.innerHTML = "";
+                if (emptyState) emptyState.style.display = "block";
+                return;
+            }
+
+            if (emptyState) emptyState.style.display = "none";
+
+            // Configure layout classes
+            if (viewLayout === "list") {
+                grid.className = "list-view-layout";
+            } else {
+                grid.className = "grid grid-3";
+            }
+
+            grid.innerHTML = filtered.map(p => {
+                const badgeHtml = p.badge ? `<span class="product-badge">${p.badge}</span>` : '';
+                
+                if (viewLayout === "grid") {
+                    return `
+                        <article class="product-card" id="card-${p.id}">
+                            ${badgeHtml}
+                            <div class="product-card-img-container">
+                                <a href="product-detail.html?id=${p.id}">
+                                    <img src="${p.images[0]}" alt="${p.name}">
+                                </a>
+                                <div class="product-card-actions">
+                                    <button class="btn btn-primary" onclick="handleAddToCart('${p.id}')">Buy Now</button>
+                                    <a href="product-detail.html?id=${p.id}" class="btn btn-secondary">Details</a>
+                                </div>
+                            </div>
+                            <div class="product-card-details">
+                                <div class="product-category">${p.category}</div>
+                                <h3 class="product-title"><a href="product-detail.html?id=${p.id}">${p.name}</a></h3>
+                                <div class="product-card-price-rating">
+                                    <div class="product-price">$${p.price.toFixed(2)}</div>
+                                    <div class="product-rating">
+                                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                        <span>${p.rating}</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    `;
+                } else {
+                    // Rating stars rendering
+                    const fullStars = Math.floor(p.rating);
+                    let starsHtml = "";
+                    for (let i = 0; i < 5; i++) {
+                        if (i < fullStars) {
+                            starsHtml += `<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none" style="margin-right:2px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>`;
+                        } else {
+                            starsHtml += `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:2px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>`;
+                        }
+                    }
+                    // Show old price if available
+                    const oldPriceHtml = p.oldPrice ? `<span class="prod-list-old-price">$${p.oldPrice.toFixed(2)}</span>` : '';
+                    
+                    return `
+                        <article class="product-card-list" id="card-${p.id}">
+                            <div class="prod-list-img-box">
+                                <a href="product-detail.html?id=${p.id}">
+                                    <img src="${p.images[0]}" alt="${p.name}">
+                                </a>
+                            </div>
+                            <div class="prod-list-info-box">
+                                <div>
+                                    <h3 class="prod-list-title"><a href="product-detail.html?id=${p.id}">${p.name}</a></h3>
+                                    <div class="prod-list-price-row">
+                                        <span class="prod-list-price">$${p.price.toFixed(2)}</span>
+                                        ${oldPriceHtml}
+                                    </div>
+                                    <div class="prod-list-rating-row">
+                                        <div class="prod-list-stars">${starsHtml}</div>
+                                        <span class="prod-list-rating-val">${p.rating}</span>
+                                        <span class="prod-list-dot"></span>
+                                        <span class="prod-list-orders">${p.reviewsCount} orders</span>
+                                        <span class="prod-list-dot"></span>
+                                        <span class="prod-list-shipping">${p.verified ? 'Free Shipping' : 'Ships in 3 days'}</span>
+                                    </div>
+                                    <p class="prod-list-description">${p.description}</p>
+                                </div>
+                                <a href="product-detail.html?id=${p.id}" class="prod-list-link">View details</a>
+                            </div>
+                            <div class="prod-list-actions-box" style="display:flex; flex-direction:column; align-items:center; gap:8px;">
+                                <button class="btn-favorite" onclick="this.classList.toggle('active'); showToast(this.classList.contains('active') ? 'Added to favorites!' : 'Removed from favorites!', 'success');" aria-label="Add to favorites">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                                </button>
+                                <button class="btn btn-primary" onclick="handleAddToCart('${p.id}')" style="font-size: 13px; font-weight: 500; height: 36px; padding: 0 12px; border-radius: 6px; width: 100%; display: flex; align-items: center; justify-content: center; background-color: #0D6EFD; color: #FFFFFF;">Buy Now</button>
+                            </div>
+                        </article>
+                    `;
+                }
+            }).join("");
+        }
+
+        /**
+         * Renders small tags listing current active filter constraints
+         */
+        function renderActiveFilterTags() {
+            const container = document.getElementById("active-filters-container");
+            if (!container) return;
+
+            let tagsHtml = [];
+
+            // Search query tag
+            if (searchQuery) {
+                tagsHtml.push(`
+                    <span class="filter-tag">
+                        Search: "${searchQuery}"
+                        <button onclick="removeSearchQuery()" aria-label="Remove Search Filter">&times;</button>
+                    </span>
+                `);
+            }
+
+            // Categories tags
+            selectedCategories.forEach(cat => {
+                tagsHtml.push(`
+                    <span class="filter-tag">
+                        Category: ${cat}
+                        <button onclick="removeCategoryFilter('${cat}')" aria-label="Remove ${cat} Filter">&times;</button>
+                    </span>
+                `);
+            });
+
+            // Brands tags
+            selectedBrands.forEach(brand => {
+                tagsHtml.push(`
+                    <span class="filter-tag">
+                        Brand: ${brand}
+                        <button onclick="removeBrandFilter('${brand}')" aria-label="Remove ${brand} Filter">&times;</button>
+                    </span>
+                `);
+            });
+
+            // Features tags
+            selectedFeatures.forEach(feat => {
+                tagsHtml.push(`
+                    <span class="filter-tag">
+                        Feature: ${feat}
+                        <button onclick="removeFeatureFilter('${feat}')" aria-label="Remove ${feat} Filter">&times;</button>
+                    </span>
+                `);
+            });
+
+            // Price range tag if modified
+            if (minPrice > 0 || maxPrice < 1000) {
+                tagsHtml.push(`
+                    <span class="filter-tag">
+                        Price: $${minPrice} - $${maxPrice}
+                        <button onclick="removePriceFilter()" aria-label="Remove Price Filter">&times;</button>
+                    </span>
+                `);
+            }
+
+            // Condition tag if not "Any"
+            if (selectedCondition !== "Any") {
+                tagsHtml.push(`
+                    <span class="filter-tag">
+                        Condition: ${selectedCondition}
+                        <button onclick="removeConditionFilter()" aria-label="Remove Condition Filter">&times;</button>
+                    </span>
+                `);
+            }
+
+            // Ratings tags
+            selectedRatings.forEach(rating => {
+                tagsHtml.push(`
+                    <span class="filter-tag">
+                        Rating: ${rating}★ & up
+                        <button onclick="removeRatingFilter(${rating})" aria-label="Remove Rating Filter">&times;</button>
+                    </span>
+                `);
+            });
+
+            // Verified Only tag
+            if (verifiedOnly) {
+                tagsHtml.push(`
+                    <span class="filter-tag">
+                        Verified Only
+                        <button onclick="removeVerifiedFilter()" aria-label="Remove Verified Filter">&times;</button>
+                    </span>
+                `);
+            }
+
+            container.innerHTML = tagsHtml.join("");
+        }
+
+        /* Filter Remove Tag Handlers */
+        window.removeSearchQuery = function() {
+            searchQuery = "";
+            const searchInput = document.getElementById("header-search-input");
+            if (searchInput) {
+                searchInput.value = "";
+            }
+            applyFiltersAndRender();
+        };
+
+        window.removeCategoryFilter = function(cat) {
+            selectedCategories = selectedCategories.filter(c => c !== cat);
+            document.querySelectorAll(".category-checkbox").forEach(box => {
+                if (box.value === cat) box.checked = false;
+            });
+            applyFiltersAndRender();
+        };
+
+        window.removeBrandFilter = function(brand) {
+            selectedBrands = selectedBrands.filter(b => b !== brand);
+            document.querySelectorAll('input[name="brand"]').forEach(box => {
+                if (box.value === brand) box.checked = false;
+            });
+            applyFiltersAndRender();
+        };
+
+        window.removeFeatureFilter = function(feat) {
+            selectedFeatures = selectedFeatures.filter(f => f !== feat);
+            document.querySelectorAll('input[name="feature"]').forEach(box => {
+                if (box.value === feat) box.checked = false;
+            });
+            applyFiltersAndRender();
+        };
+
+        window.removePriceFilter = function() {
+            minPrice = 0;
+            maxPrice = 1000;
+            const priceSlider = document.getElementById("price-slider");
+            const priceMinInput = document.getElementById("price-min");
+            const priceMaxInput = document.getElementById("price-max");
+            if (priceSlider) priceSlider.value = 1000;
+            if (priceMinInput) priceMinInput.value = 0;
+            if (priceMaxInput) priceMaxInput.value = 1000;
+            applyFiltersAndRender();
+        };
+
+        window.removeConditionFilter = function() {
+            selectedCondition = "Any";
+            const anyRadio = document.querySelector('input[name="condition"][value="Any"]');
+            if (anyRadio) anyRadio.checked = true;
+            applyFiltersAndRender();
+        };
+
+        window.removeRatingFilter = function(rating) {
+            selectedRatings = selectedRatings.filter(r => r !== rating);
+            document.querySelectorAll('input[name="rating"]').forEach(box => {
+                if (parseInt(box.value) === rating) box.checked = false;
+            });
+            applyFiltersAndRender();
+        };
+
+        window.removeVerifiedFilter = function() {
+            verifiedOnly = false;
+            const verifiedToggle = document.getElementById("verified-only-toggle");
+            if (verifiedToggle) verifiedToggle.checked = false;
+            applyFiltersAndRender();
+        };
+    </script>
+</body>
+</html>

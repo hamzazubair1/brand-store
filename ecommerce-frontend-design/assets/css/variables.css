@@ -1,0 +1,60 @@
+/* Google Fonts import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    /* Fonts */
+    --font-primary: 'Inter', sans-serif;
+
+    /* Color Palette - Figma Community E-Commerce (Blue Theme) */
+    --color-bg-body: #F7F8F9;
+    --color-bg-card: #FFFFFF;
+    
+    --color-primary: #0D6EFD; /* Figma Brand Blue */
+    --color-primary-hover: #0a58ca;
+    --color-primary-light: #E5F1FF; /* Selected sidebar category */
+    
+    /* Highlight banners */
+    --color-accent-orange: #E29B12; /* Warm Orange block */
+    --color-accent-teal: #55A0A4; /* Teal block */
+    
+    /* Semantic Colors */
+    --color-success: #00B517;
+    --color-error: #FA3434;
+    --color-discount-bg: #FFE5E5;
+    --color-discount-text: #EB3C3C;
+    
+    /* Text Colors */
+    --color-text-primary: #1C1C1C;
+    --color-text-secondary: #505050;
+    --color-text-muted: #8B96A5;
+    --color-text-light: #FFFFFF;
+    
+    /* Borders */
+    --color-border: #DEE2E7;
+    --color-border-hover: #B3B3B3;
+
+    /* Spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 20px;
+    --spacing-xl: 32px;
+    --spacing-xxl: 48px;
+
+    /* Borders */
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+    --radius-round: 50%;
+
+    /* Shadows */
+    --shadow-card: 0 1px 3px rgba(56, 65, 74, 0.1);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.05);
+
+    /* Transitions */
+    --transition-fast: 0.15s ease-in-out;
+    --transition-normal: 0.25s ease-in-out;
+    
+    /* Layout */
+    --max-width: 1200px;
+}

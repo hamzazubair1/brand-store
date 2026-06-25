@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand Store | Shop Electronics, Fashion & More</title>
+    <meta name="description" content="Shop the latest electronics, fashion, home decor, and lifestyle products at Brand Store. Find the best deals with secure checkout.">
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style-v4.css">
+</head>
+<body>
+
+    <!-- Header Hook (Dynamic load) -->
+    <header id="main-header" class="site-header"></header>
+
+    <!-- Main Content -->
+    <main class="main-content" style="margin-top: 0; padding-top: var(--spacing-md); padding-bottom: var(--spacing-xxl);">
+        <div class="container">
+            
+            <!-- HERO / COVER CARD SECTION -->
+            <section class="card-box hero-card section-margin">
+                <!-- Left Categories Sidebar -->
+                <nav aria-label="Hero category navigation">
+                    <ul class="hero-sidebar-nav">
+                        <li class="active"><a href="product-list.html?category=Automobiles">Automobiles</a></li>
+                        <li><a href="product-list.html?category=Clothes">Clothes and wear</a></li>
+                        <li><a href="product-list.html?category=Furniture">Home interiors</a></li>
+                        <li><a href="product-list.html?category=Smart Devices">Computer and tech</a></li>
+                        <li><a href="product-list.html?category=Tools">Tools, equipments</a></li>
+                        <li><a href="product-list.html?category=Sports">Sports and outdoor</a></li>
+                        <li><a href="product-list.html?category=Pets">Animal and pets</a></li>
+                        <li><a href="product-list.html?category=Machinery">Machinery tools</a></li>
+                        <li><a href="product-list.html">More category</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Middle Slide Banner -->
+                <div class="hero-slide-banner">
+                    <span class="subtitle">Latest trending</span>
+                    <h1 class="title">Electronic items</h1>
+                    <a href="product-list.html" class="btn btn-white">Learn more</a>
+                </div>
+
+                <!-- Right Stack Widgets -->
+                <div class="hero-right-widgets">
+                    <!-- Widget 1: Profile welcome -->
+                    <div class="widget-welcome">
+                        <div class="user-avatar-row">
+                            <div class="user-avatar-icon flex-center">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                            </div>
+                            <p>Hi, user<br>let's get started</p>
+                        </div>
+                        <button type="button" class="btn btn-blue" onclick="showToast('Registration is a demonstration!', 'success')">Join now</button>
+                        <button type="button" class="btn btn-white" onclick="showToast('Log in screen is a demonstration!', 'success')">Log in</button>
+                    </div>
+
+                    <!-- Widget 2: Orange block -->
+                    <div class="widget-promo-orange">
+                        <p>Get US $10 off with a new supplier</p>
+                    </div>
+
+                    <!-- Widget 3: Teal block -->
+                    <div class="widget-promo-teal">
+                        <p>Send quotes with supplier preferences</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DEALS AND OFFERS SECTION -->
+            <section class="card-box deals-container section-margin">
+                <!-- Left Countdown Timer Column -->
+                <div class="deals-timer-column">
+                    <div>
+                        <h2>Deals and offers</h2>
+                        <p>Hygiene equipments</p>
+                    </div>
+                    
+                    <div class="countdown-row" id="countdown-timer">
+                        <div class="timer-block">
+                            <span class="time-num" id="days-val">04</span>
+                            <span class="time-unit">Days</span>
+                        </div>
+                        <div class="timer-block">
+                            <span class="time-num" id="hours-val">13</span>
+                            <span class="time-unit">Hour</span>
+                        </div>
+                        <div class="timer-block">
+                            <span class="time-num" id="mins-val">34</span>
+                            <span class="time-unit">Min</span>
+                        </div>
+                        <div class="timer-block">
+                            <span class="time-num" id="secs-val">56</span>
+                            <span class="time-unit">Sec</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Deals Products List -->
+                <div class="deals-products-row">
+                    <!-- Deal Item 1 -->
+                    <a href="product-detail.html?id=smart-watch" class="deal-product-item" style="text-decoration:none; color:inherit;">
+                        <div class="deal-product-img">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=160" alt="Smart watch">
+                        </div>
+                        <span class="deal-product-name">Smart watches</span>
+                        <span class="deal-discount-badge">-25%</span>
+                    </a>
+                    <!-- Deal Item 2 -->
+                    <a href="product-list.html?category=Smart Devices" class="deal-product-item" style="text-decoration:none; color:inherit;">
+                        <div class="deal-product-img">
+                            <img src="https://images.unsplash.com/photo-1496181130204-755241524eab?w=160" alt="Laptop">
+                        </div>
+                        <span class="deal-product-name">Laptops</span>
+                        <span class="deal-discount-badge">-15%</span>
+                    </a>
+                    <!-- Deal Item 3 -->
+                    <a href="product-detail.html?id=camera-pro" class="deal-product-item" style="text-decoration:none; color:inherit;">
+                        <div class="deal-product-img">
+                            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=160" alt="Camera">
+                        </div>
+                        <span class="deal-product-name">GoPro cameras</span>
+                        <span class="deal-discount-badge">-40%</span>
+                    </a>
+                    <!-- Deal Item 4 -->
+                    <a href="product-list.html?category=Smart Devices" class="deal-product-item" style="text-decoration:none; color:inherit;">
+                        <div class="deal-product-img">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=160" alt="Headphones">
+                        </div>
+                        <span class="deal-product-name">Headphones</span>
+                        <span class="deal-discount-badge">-25%</span>
+                    </a>
+                    <!-- Deal Item 5 -->
+                    <a href="product-detail.html?id=camera-pro" class="deal-product-item" style="text-decoration:none; color:inherit;">
+                        <div class="deal-product-img">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=160" alt="Phone">
+                        </div>
+                        <span class="deal-product-name">Canon cameras</span>
+                        <span class="deal-discount-badge">-25%</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- HOME AND OUTDOOR SECTION -->
+            <section class="card-box category-split-box section-margin">
+                <!-- Left visual banner -->
+                <div class="split-banner-block" style="background-image: linear-gradient(rgba(240,230,210,0.8), rgba(240,230,210,0.4)), url('https://images.unsplash.com/photo-1513694203232-719a280e022f?w=300');">
+                    <h2>Home and outdoor</h2>
+                    <a href="product-list.html?category=Furniture" class="btn btn-white">Source now</a>
+                </div>
+
+                <!-- Right grid (4 columns, 2 rows) -->
+                <div class="split-grid-tiles">
+                    <!-- Tile 1 -->
+                    <a href="product-detail.html?id=oak-chair" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Soft chairs</span>
+                            <span class="tile-price">From USD 19</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=120" alt="Soft chairs">
+                        </div>
+                    </a>
+                    <!-- Tile 2 -->
+                    <a href="product-list.html?category=Furniture" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Sofa & chair</span>
+                            <span class="tile-price">From USD 19</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=120" alt="Sofa & chair">
+                        </div>
+                    </a>
+                    <!-- Tile 3 -->
+                    <a href="product-list.html?category=Lifestyle" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Kitchen dishes</span>
+                            <span class="tile-price">From USD 19</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=120" alt="Kitchen dishes">
+                        </div>
+                    </a>
+                    <!-- Tile 4 -->
+                    <a href="product-detail.html?id=ambient-lamp" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Minimalist lamp</span>
+                            <span class="tile-price">From USD 19</span>
+                        </div>
+                        <div class="tile-img">
+                             <img src="https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=120" alt="Minimalist lamp">
+                        </div>
+                    </a>
+                    <!-- Tile 5 -->
+                    <a href="product-list.html?category=Lifestyle" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Kitchen mixer</span>
+                            <span class="tile-price">From USD 100</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1578643463396-0997cb5328c1?w=120" alt="Kitchen mixer">
+                        </div>
+                    </a>
+                    <!-- Tile 6 -->
+                    <a href="product-detail.html?id=french-press" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Blenders</span>
+                            <span class="tile-price">From USD 39</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1570222034659-c2241c0a004a?w=120" alt="Blenders">
+                        </div>
+                    </a>
+                    <!-- Tile 7 -->
+                    <a href="product-list.html?category=Furniture" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Home appliance</span>
+                            <span class="tile-price">From USD 19</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=120" alt="Home appliance">
+                        </div>
+                    </a>
+                    <!-- Tile 8 -->
+                    <a href="product-detail.html?id=french-press" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Coffee maker</span>
+                            <span class="tile-price">From USD 10</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1517256064527-09c53b2d0bc6?w=120" alt="Coffee maker">
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <!-- CONSUMER ELECTRONICS AND GADGETS SECTION -->
+            <section class="card-box category-split-box section-margin">
+                <!-- Left visual banner -->
+                <div class="split-banner-block" style="background-image: linear-gradient(rgba(215,225,240,0.8), rgba(215,225,240,0.4)), url('https://images.unsplash.com/photo-1526738549149-8e07eca6c147?w=300');">
+                    <h2>Consumer electronics and gadgets</h2>
+                    <a href="product-list.html?category=Smart Devices" class="btn btn-white">Source now</a>
+                </div>
+
+                <!-- Right grid (4 columns, 2 rows) -->
+                <div class="split-grid-tiles">
+                    <!-- Tile 1 -->
+                    <a href="product-detail.html?id=smart-watch" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Smart watches</span>
+                            <span class="tile-price">From USD 19</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=120" alt="Smart watches">
+                        </div>
+                    </a>
+                    <!-- Tile 2 -->
+                    <a href="product-detail.html?id=camera-pro" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Cameras</span>
+                            <span class="tile-price">From USD 89</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=120" alt="Cameras">
+                        </div>
+                    </a>
+                    <!-- Tile 3 -->
+                    <a href="product-list.html?category=Smart Devices" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Headphones</span>
+                            <span class="tile-price">From USD 10</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=120" alt="Headphones">
+                        </div>
+                    </a>
+                    <!-- Tile 4 -->
+                    <a href="product-detail.html?id=smart-watch" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Fitness watch</span>
+                            <span class="tile-price">From USD 90</span>
+                        </div>
+                        <div class="tile-img">
+                             <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=120" alt="Fitness watch">
+                        </div>
+                    </a>
+                    <!-- Tile 5 -->
+                    <a href="product-list.html?category=Smart Devices" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Gaming set</span>
+                            <span class="tile-price">From USD 35</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=120" alt="Gaming set">
+                        </div>
+                    </a>
+                    <!-- Tile 6 -->
+                    <a href="product-list.html?category=Smart Devices" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Laptops & PC</span>
+                            <span class="tile-price">From USD 340</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1496181130204-755241524eab?w=120" alt="Laptops & PC">
+                        </div>
+                    </a>
+                    <!-- Tile 7 -->
+                    <a href="product-list.html?category=Smart Devices" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Smartphones</span>
+                            <span class="tile-price">From USD 19</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=120" alt="Smartphones">
+                        </div>
+                    </a>
+                    <!-- Tile 8 -->
+                    <a href="product-list.html?category=Smart Devices" class="grid-product-tile" style="text-decoration:none; color:inherit;">
+                        <div class="tile-info">
+                            <span class="tile-name">Electric kettle</span>
+                            <span class="tile-price">From USD 240</span>
+                        </div>
+                        <div class="tile-img">
+                            <img src="https://images.unsplash.com/photo-1594051673822-777c5780a4a6?w=120" alt="Electric kettle">
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <!-- REQUEST FOR QUOTE (RFQ) SECTION -->
+            <section class="rfq-section-banner section-margin" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200');">
+                <div class="rfq-overlay-shading"></div>
+                <div class="rfq-container-inner">
+                    <div class="rfq-text-column">
+                        <h2>An easy way to send requests to all suppliers</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    </div>
+                    <div class="rfq-form-card">
+                        <h3>Send quote to suppliers</h3>
+                        <form id="rfq-supplier-form" onsubmit="event.preventDefault(); showToast('Inquiry sent successfully to suppliers!', 'success'); this.reset();">
+                            <div class="rfq-form-group">
+                                <input type="text" class="rfq-input" placeholder="What item you need?" required>
+                            </div>
+                            <div class="rfq-form-group">
+                                <textarea class="rfq-textarea" placeholder="Type more details" required></textarea>
+                            </div>
+                            <div class="rfq-qty-row">
+                                <input type="number" class="rfq-input" placeholder="Quantity" min="1" required>
+                                <select class="rfq-select" aria-label="Quantity units">
+                                    <option value="pcs">Pcs</option>
+                                    <option value="liters">Liters</option>
+                                    <option value="kg">Kg</option>
+                                    <option value="boxes">Boxes</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-blue rfq-submit-btn">Send inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RECOMMENDED ITEMS SECTION -->
+            <section class="recommended-section section-margin">
+                <h2>Recommended items</h2>
+                <div class="grid recommended-grid" id="recommended-items-grid">
+                    <!-- Dynamically rendered from products.js -->
+                </div>
+            </section>
+
+            <!-- EXTRA SERVICES SECTION -->
+            <section class="extra-services-section section-margin">
+                <h2>Our extra services</h2>
+                <div class="grid services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=300" alt="Hubs">
+                        </div>
+                        <div class="service-card-icon-badge">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Source from Industry Hubs</h3>
+                        </div>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=300" alt="Customize">
+                        </div>
+                        <div class="service-card-icon-badge">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path><path d="M12 6V12L16 14"></path></svg>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Customize Your Products</h3>
+                        </div>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=300" alt="Shipping">
+                        </div>
+                        <div class="service-card-icon-badge">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Fast, reliable shipping by ocean or air</h3>
+                        </div>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="service-card">
+                        <div class="service-card-img">
+                            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=300" alt="Inspection">
+                        </div>
+                        <div class="service-card-icon-badge">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                        </div>
+                        <div class="service-card-body">
+                            <h3>Product monitoring and inspection</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SUPPLIERS BY REGION SECTION -->
+            <section class="regions-section section-margin">
+                <h2>Suppliers by region</h2>
+                <div class="regions-grid">
+                    <!-- UAE -->
+                    <div class="region-item">
+                        <span class="region-flag-emoji">🇦🇪</span>
+                        <div class="region-info">
+                            <span class="region-name">Arabic Emirates</span>
+                            <span class="region-url">shopname.ae</span>
+                        </div>
+                    </div>
+                    <!-- Australia -->
+                    <div class="region-item">
+                        <span class="region-flag-emoji">🇦🇺</span>
+                        <div class="region-info">
+                            <span class="region-name">Australia</span>
+                            <span class="region-url">shopname.ae</span>
+                        </div>
+                    </div>
+                    <!-- US -->
+                    <div class="region-item">
+                        <span class="region-flag-emoji">🇺🇸</span>
+                        <div class="region-info">
+                            <span class="region-name">United States</span>
+                            <span class="region-url">shopname.ae</span>
+                        </div>
+                    </div>
+                    <!-- Russia -->
+                    <div class="region-item">
+                        <span class="region-flag-emoji">🇷🇺</span>
+                        <div class="region-info">
+                            <span class="region-name">Russia</span>
+                            <span class="region-url">shopname.ru</span>
+                        </div>
+                    </div>
+                    <!-- Italy -->
+                    <div class="region-item">
+                        <span class="region-flag-emoji">🇮🇹</span>
+                        <div class="region-info">
+                            <span class="region-name">Italy</span>
+                            <span class="region-url">shopname.it</span>
+                        </div>
+                    </div>
+                    <!-- Denmark -->
+                    <div class="region-item">
+                        <span class="region-flag-emoji">🇩🇰</span>
+                        <div class="region-info">
+                            <span class="region-name">Denmark</span>
+                            <span class="region-url">denmark.co.dk</span>
+                        </div>
+                    </div>
+                    <!-- France -->
+                    <div class="region-item">
+                        <span class="region-flag-emoji">🇫🇷</span>
+                        <div class="region-info">
+                            <span class="region-name">France</span>
+                            <span class="region-url">shopname.com.fr</span>
+                        </div>
+                    </div>
+                    <!-- UAE 2 -->
+                    <div class="region-item">
+                        <span class="region-flag-emoji">🇦🇪</span>
+                        <div class="region-info">
+                            <span class="region-name">Arabic Emirates</span>
+                            <span class="region-url">shopname.ae</span>
+                        </div>
+                    </div>
+                    <!-- China -->
+                    <div class="region-item">
+                        <span class="region-flag-emoji">🇨🇳</span>
+                        <div class="region-info">
+                            <span class="region-name">China</span>
+                            <span class="region-url">shopname.ae</span>
+                        </div>
+                    </div>
+                    <!-- GB -->
+                    <div class="region-item">
+                        <span class="region-flag-emoji">🇬🇧</span>
+                        <div class="region-info">
+                            <span class="region-name">Great Britain</span>
+                            <span class="region-url">shopname.co.uk</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- NEWSLETTER BANNER -->
+    <section class="newsletter-banner-block">
+        <div class="container">
+            <h2>Subscribe on our newsletter</h2>
+            <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+            <form class="newsletter-form-row" id="footer-newsletter-form">
+                <div class="newsletter-email-wrapper">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    <input type="email" placeholder="Email" required aria-label="Email Address for newsletter">
+                </div>
+                <button type="submit" class="btn btn-blue">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Hook (Dynamic load) -->
+    <footer id="main-footer" class="site-footer"></footer>
+
+    <!-- Global Scripts -->
+    <script src="assets/js/products.js?v=6"></script>
+    <script src="assets/js/main-v4.js?v=6"></script>
+
+    <!-- Page Specific Script -->
+    <script>
+        // Countdown timer
+        document.addEventListener("DOMContentLoaded", () => {
+            let days = 4, hours = 13, mins = 34, secs = 56;
+            const daysEl = document.getElementById("days-val");
+            const hoursEl = document.getElementById("hours-val");
+            const minsEl = document.getElementById("mins-val");
+            const secsEl = document.getElementById("secs-val");
+            setInterval(() => {
+                if (secs > 0) { secs--; } else {
+                    secs = 59;
+                    if (mins > 0) { mins--; } else {
+                        mins = 59;
+                        if (hours > 0) { hours--; } else {
+                            hours = 23;
+                            if (days > 0) days--;
+                        }
+                    }
+                }
+                if (daysEl) daysEl.textContent = String(days).padStart(2, '0');
+                if (hoursEl) hoursEl.textContent = String(hours).padStart(2, '0');
+                if (minsEl) minsEl.textContent = String(mins).padStart(2, '0');
+                if (secsEl) secsEl.textContent = String(secs).padStart(2, '0');
+            }, 1000);
+
+            // Render recommended items dynamically
+            const grid = document.getElementById("recommended-items-grid");
+            if (grid && typeof getAllProducts === "function") {
+                const products = getAllProducts().slice(0, 10);
+                grid.innerHTML = products.map(p => `
+                    <a href="product-detail.html?id=${p.id}" class="recommended-card" style="text-decoration:none; color:inherit;">
+                        <div class="rec-img-container">
+                            <img src="${p.images[0]}" alt="${p.name}" loading="lazy">
+                        </div>
+                        <span class="rec-price">$${p.price.toFixed(2)}</span>
+                        <span class="rec-name">${p.name}</span>
+                    </a>
+                `).join("");
+            }
+        });
+    </script>
+</body>
+</html>

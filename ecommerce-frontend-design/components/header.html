@@ -1,0 +1,486 @@
+<style>
+/* ==========================================================================
+   HEADER COMPONENT STYLES (Figma Mockup Replica)
+   ========================================================================== */
+.brand-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* Overlapping Logo Symbol layer shapes */
+.logo-symbol-custom {
+    position: relative;
+    width: 32px;
+    height: 32px;
+    margin-right: 10px;
+}
+.symbol-layer-1 {
+    position: absolute;
+    left: 2.17%;
+    right: 10.87%;
+    top: 4.35%;
+    bottom: 4.35%;
+    background: #0D6EFD;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    z-index: 2;
+}
+.symbol-layer-2 {
+    position: absolute;
+    left: 17.39%;
+    right: 0%;
+    top: 4.35%;
+    bottom: 4.35%;
+    background: rgba(13, 110, 253, 0.2);
+    border-radius: 4px;
+    z-index: 1;
+}
+
+.brand-text-logo {
+    font-family: 'Inter';
+    font-weight: 700;
+    font-size: 22px;
+    color: #8CB7F5;
+}
+
+/* Header Top Alibaba specs */
+.header-top {
+    height: 86px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #F7F8F9;
+    background: #FFFFFF;
+}
+
+/* Search Form Rectangle specs */
+.header-search-bar {
+    display: flex;
+    align-items: center;
+    border: 1px solid #0D6EFD;
+    border-radius: 6px;
+    height: 40px;
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.header-search-bar input {
+    flex: 1;
+    padding: 0 12px;
+    font-family: 'Inter';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    color: #8B96A5; /* Placeholder style */
+    border: none;
+    outline: none;
+}
+.header-search-bar input:focus {
+    color: #1C1C1C;
+}
+
+.header-search-bar select {
+    border: none;
+    border-left: 1px solid #0D6EFD;
+    padding: 0 10px;
+    font-family: 'Inter';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    color: #1C1C1C;
+    height: 100%;
+    cursor: pointer;
+    background-color: #fff;
+    outline: none;
+}
+
+/* Search Button specs */
+.search-btn {
+    background: linear-gradient(180deg, #127FFF 0%, #0067FF 100%);
+    color: #FFFFFF;
+    height: 100%;
+    padding: 0 24px;
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 19px;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+}
+
+/* Actions specs (My cart, Orders, Message, Profile) */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.action-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 15px;
+    color: #8B96A5;
+    min-width: 54px;
+    text-align: center;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.action-link svg {
+    color: #8B96A5;
+}
+
+.action-link:hover, .action-link:hover svg {
+    color: #0D6EFD;
+}
+
+.cart-count-badge {
+    position: absolute;
+    top: -5px;
+    right: 4px;
+    background-color: #0D6EFD;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #fff;
+}
+
+/* Bottom Header items */
+/* Bottom Header items (navbar-alibaba specs) */
+.header-bottom {
+    height: 56px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #FFFFFF;
+    border-top: 1px solid #E0E0E0;
+    border-bottom: 1px solid #E0E0E0;
+}
+.nav-menu-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+}
+.nav-menu-links a {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 22px;
+    color: #1C1C1C;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+}
+.nav-menu-links a:hover {
+    color: #0D6EFD;
+}
+.category-menu-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500 !important;
+}
+.category-menu-toggle svg {
+    color: #1C1C1C;
+}
+.header-meta-dropdowns {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.meta-dropdown {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 22px;
+    color: #1C1C1C;
+}
+.meta-dropdown svg {
+    color: #8B96A5; /* Vector expand_more background */
+}
+
+/* Cart Overlay Drawer */
+.cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    z-index: 2000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease-in-out, visibility 0.25s ease-in-out;
+}
+.cart-overlay.open {
+    opacity: 1;
+    visibility: visible;
+}
+.cart-drawer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    max-width: 450px;
+    height: 100%;
+    background-color: #fff;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%);
+    transition: transform 0.25s ease-in-out;
+}
+.cart-overlay.open .cart-drawer {
+    transform: translateX(0);
+}
+.cart-header {
+    padding: 20px;
+    border-bottom: 1px solid #DEE2E7;
+}
+.cart-items-container {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+}
+.cart-footer {
+    padding: 20px;
+    border-top: 1px solid #DEE2E7;
+    background-color: #F7F8F9;
+}
+.cart-subtotal {
+    margin-bottom: 20px;
+}
+.cart-subtotal span:last-child {
+    font-weight: 700;
+    font-size: 1.15rem;
+}
+
+/* Mobile responsive navigation styles */
+.mobile-menu-toggle-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: #1C1C1C;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+.mobile-menu-toggle-btn svg {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .header-top {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 12px 0;
+        gap: 12px;
+    }
+    .mobile-menu-toggle-btn {
+        display: block;
+        order: 0;
+    }
+    .brand-logo {
+        order: 1;
+    }
+    .header-actions {
+        order: 2;
+        gap: 12px;
+    }
+    .header-actions .action-link:not(#header-cart-btn) {
+        display: none;
+    }
+    .header-search-bar {
+        order: 3;
+        max-width: 100%;
+    }
+    .header-search-bar select {
+        display: none;
+    }
+    .header-bottom {
+        display: none;
+    }
+    .header-bottom.active {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        background-color: #FFFFFF;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        border-bottom: 1px solid var(--color-border);
+        box-shadow: var(--shadow-md);
+        padding: var(--spacing-md);
+        z-index: 999;
+    }
+    .header-bottom.active nav {
+        width: 100%;
+    }
+    .header-bottom.active .nav-menu-links {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-md);
+        width: 100%;
+    }
+    .header-bottom.active .nav-menu-links li {
+        width: 100%;
+    }
+    .header-bottom.active .header-meta-dropdowns {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-md);
+        margin-top: var(--spacing-md);
+        padding-top: var(--spacing-md);
+        border-top: 1px solid var(--color-border);
+        width: 100%;
+    }
+}
+@media (max-width: 480px) {
+    .cart-drawer {
+        max-width: 100%;
+    }
+}
+</style>
+
+
+<div class="container">
+    <!-- Header Top Row: Logo, Search, Actions -->
+    <div class="header-top">
+        <!-- Mobile Hamburger Button -->
+        <button type="button" class="mobile-menu-toggle-btn" id="mobile-menu-btn" aria-label="Toggle navigation">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+
+        <!-- Logo -->
+        <a href="index.html" class="brand-logo">
+            <div class="logo-symbol-custom">
+                <div class="symbol-layer-2"></div>
+                <div class="symbol-layer-1">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                </div>
+            </div>
+            <span class="brand-text-logo">Brand</span>
+        </a>
+
+        <!-- Centered Search bar -->
+        <div class="header-search-bar">
+            <input type="text" id="header-search-input" placeholder="Search" aria-label="Search items">
+            <select id="header-search-category" aria-label="Select search category">
+                <option value="">All category</option>
+                <option value="Furniture">Furniture</option>
+                <option value="Lighting">Lighting</option>
+                <option value="Smart Devices">Smart Devices</option>
+                <option value="Lifestyle">Lifestyle</option>
+            </select>
+            <button type="button" class="search-btn" id="header-search-btn">Search</button>
+        </div>
+
+        <!-- Right Side User Actions -->
+        <div class="header-actions">
+            <!-- Profile -->
+            <div class="action-link" id="action-profile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                <span>Profile</span>
+            </div>
+            <!-- Message -->
+            <div class="action-link" id="action-message">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                <span>Message</span>
+            </div>
+            <!-- Orders -->
+            <div class="action-link" id="action-orders">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                <span>Orders</span>
+            </div>
+            <!-- Cart Button -->
+            <a href="cart.html" class="action-link" id="header-cart-btn" style="position: relative;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <span>My cart</span>
+                <span class="cart-count-badge" id="cart-count" style="display: none;">0</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Header Bottom Row: Navigation menu, Flag/Country -->
+    <div class="header-bottom" id="header-nav-menu">
+        <nav>
+            <ul class="nav-menu-links">
+                <li>
+                    <a href="#" class="category-menu-toggle" id="mobile-menu-btn-bottom">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                        All category
+                    </a>
+                </li>
+                <li><a href="product-list.html">Hot offers</a></li>
+                <li><a href="#">Gift boxes</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Menu item</a></li>
+                <li><a href="#">Help</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-meta-dropdowns">
+            <div class="meta-dropdown" id="dropdown-language">
+                <span>English, USD</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="meta-dropdown" id="dropdown-shipping">
+                <span>Ship to</span>
+                <span class="region-flag-emoji">🇩🇪</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Cart Slide Overlay (Drawer) -->
+<div class="cart-overlay" id="cart-overlay">
+    <div class="cart-drawer">
+        <div class="cart-header flex-between">
+            <h3 class="serif">Your Bag</h3>
+            <button class="btn-icon" id="cart-close-btn" aria-label="Close cart">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+        </div>
+        <div class="cart-items-container" id="cart-items">
+            <!-- Cart items will be dynamically injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-subtotal flex-between" style="margin-bottom: var(--spacing-md);">
+                <span>Subtotal</span>
+                <span id="cart-subtotal-value">$0.00</span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+                <a href="cart.html" class="btn btn-blue" id="drawer-view-cart-btn" style="width: 100%; height: 40px; background: linear-gradient(180deg, #127FFF 0%, #0067FF 100%); color: #FFFFFF; font-weight: 500; text-align: center; display: flex; align-items: center; justify-content: center; border-radius: 6px; text-decoration: none;">View Cart</a>
+                <button type="button" class="btn btn-white" id="drawer-continue-btn" style="width: 100%; height: 40px; border: 1px solid #DEE2E7; background: #FFFFFF; color: #0D6EFD; font-weight: 500; border-radius: 6px; cursor: pointer;">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+</div>
